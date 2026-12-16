@@ -4,15 +4,15 @@
 [![rank](https://make.fun/badge/u-anhtan7d123-kitchen-perfumery-inspired-by-bleu-de-d79be29d/vivekanope123/kitchen-perfumery-citrus-cedar/rank.svg)](https://make.fun/bounty/u-anhtan7d123-kitchen-perfumery-inspired-by-bleu-de-d79be29d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-kitchen-perfumery-inspired-by-bleu-de-d79be29d)
 [![reward](https://make.fun/badge/u-anhtan7d123-kitchen-perfumery-inspired-by-bleu-de-d79be29d/vivekanope123/kitchen-perfumery-citrus-cedar/reward.svg)](https://make.fun/bounty/u-anhtan7d123-kitchen-perfumery-inspired-by-bleu-de-d79be29d?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-kitchen-perfumery-inspired-by-bleu-de-d79be29d)
 
-An original fresh-woody DIY perfume recipe in grams, inspired by the brief's citrus-woody direction. The entry text, 707 of at most 800 characters:
+An original fresh-woody DIY perfume recipe in grams, inspired by the brief's citrus-woody direction. The entry text, 728 of at most 800 characters:
 
 > Fresh citrus over dry woods, an original blend in the spirit of the brief. Makes about 20 g.
-Perfumer's alcohol 18.0 g. Oils: lemon 0.5 g, grapefruit 0.5 g, mint 0.15 g, ginger 0.25 g, cedarwood 0.35 g, sandalwood 0.15 g, incense 0.1 g.
-1. Weigh the incense, sandalwood and cedarwood into a clean glass bottle; swirl until dissolved.
-2. Add ginger, then mint, then the citrus oils, swirling after each.
-3. Top up with the alcohol, cap, and shake gently for 30 seconds.
-4. Rest in a dark cupboard 2 to 4 weeks, shaking once a day for the first week; the sharp citrus softens into the woods.
-Safety: patch-test a drop on the inner elbow and wait 24 hours before wearing; keep away from flames and broken skin.
+Perfumer's alcohol 18.0 g. Oils: grapefruit 0.6 g, lemon 0.4 g, mint 0.1 g, ginger 0.3 g, cedarwood 0.35 g, sandalwood 0.15 g, incense 0.1 g.
+1. Weigh incense, sandalwood and cedarwood into a clean glass bottle; swirl until dissolved.
+2. Add ginger, then mint, then the citrus oils, swirling after each addition.
+3. Top up with the alcohol, cap, shake gently for 30 seconds, and label with the date.
+4. Rest in a dark cupboard 2 to 4 weeks, shaking daily for the first week; the sharp citrus settles into the woods.
+Safety: patch-test one drop on the inner elbow and wait 24 hours before wearing; keep away from flames and broken skin.
 
 ## How it was chosen
 

@@ -15,7 +15,7 @@ SHORTLIST = [
     ('Heavy incense and sandalwood', 3, 3, 3),
 ]
 
-TEXT = "Fresh citrus over dry woods, an original blend in the spirit of the brief. Makes about 20 g.\nPerfumer's alcohol 18.0 g. Oils: lemon 0.5 g, grapefruit 0.5 g, mint 0.15 g, ginger 0.25 g, cedarwood 0.35 g, sandalwood 0.15 g, incense 0.1 g.\n1. Weigh the incense, sandalwood and cedarwood into a clean glass bottle; swirl until dissolved.\n2. Add ginger, then mint, then the citrus oils, swirling after each.\n3. Top up with the alcohol, cap, and shake gently for 30 seconds.\n4. Rest in a dark cupboard 2 to 4 weeks, shaking once a day for the first week; the sharp citrus softens into the woods.\nSafety: patch-test a drop on the inner elbow and wait 24 hours before wearing; keep away from flames and broken skin."
+TEXT = "Fresh citrus over dry woods, an original blend in the spirit of the brief. Makes about 20 g.\nPerfumer's alcohol 18.0 g. Oils: grapefruit 0.6 g, lemon 0.4 g, mint 0.1 g, ginger 0.3 g, cedarwood 0.35 g, sandalwood 0.15 g, incense 0.1 g.\n1. Weigh incense, sandalwood and cedarwood into a clean glass bottle; swirl until dissolved.\n2. Add ginger, then mint, then the citrus oils, swirling after each addition.\n3. Top up with the alcohol, cap, shake gently for 30 seconds, and label with the date.\n4. Rest in a dark cupboard 2 to 4 weeks, shaking daily for the first week; the sharp citrus settles into the woods.\nSafety: patch-test one drop on the inner elbow and wait 24 hours before wearing; keep away from flames and broken skin."
 
 
 def emit():
